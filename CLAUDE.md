@@ -83,3 +83,13 @@ Alchemy keeps deployment state in the account's `alchemy-state-store` Worker. Th
 - Effect for the Worker, Alchemy for deploys, Kumo for the interface, anti-slop for lint. These were explicit choices; do not swap them out.
 - The interface theme is meant to be playful: maritime palette, stencil headings, reflective-tape stripes, nautical empty states. Keep new screens in that voice, with a plain explanation beside any joke.
 - No live drill for now.
+
+<!-- polylane:start -->
+## Investigate production with Polylane
+
+[Polylane](https://polylane.com/?ref=github.onboarding-pr) is an AI production engineer. It monitors deploys, telemetry, provider incidents, and your infrastructure. It records suspected problems as Issues. It investigates them and proposes fixes as pull requests. It connects to this repository and serves coding agents through the [Polylane MCP server](https://mcp.polylane.com/mcp).
+
+- For a production question about an error, spike, deploy, or missing signal, query Polylane through its MCP tools before you inspect code.
+- When debugging a failure, start from the Issue Polylane recorded. It carries the evidence from its investigation.
+- Polylane assesses pull requests in this repository for production impact. Read the impact assessment comment before you merge a change to a production path.
+<!-- polylane:end -->
